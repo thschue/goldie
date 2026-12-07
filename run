@@ -42,10 +42,10 @@ set -eu
 GOLANGCI_LINT=github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
 # OpenAPI linter (MIT).
 # renovate: datasource=go depName=github.com/daveshanley/vacuum
-VACUUM=github.com/daveshanley/vacuum@v0.42.3
+VACUUM=github.com/daveshanley/vacuum@v0.43.0
 # OpenAPI breaking-change detector (Apache-2.0), for ADR 0011.
 # renovate: datasource=go depName=github.com/oasdiff/oasdiff
-OASDIFF=github.com/oasdiff/oasdiff@v1.39.0
+OASDIFF=github.com/oasdiff/oasdiff@v1.41.0
 # Go vulnerability scanner (BSD-3-Clause), from the Go team.
 # renovate: datasource=go depName=golang.org/x/vuln
 GOVULNCHECK=golang.org/x/vuln/cmd/govulncheck@v1.10.0
